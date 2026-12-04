@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-03T14:57:43.469Z",
+  "lastUpdated": "2026-12-04T13:21:46.761Z",
   "platforms": {
     "leetcode": {
       "username": "OmSharma152",
       "profileUrl": "https://leetcode.com/u/OmSharma152/",
       "avatarUrl": "https://assets.leetcode.com/users/OmSharma152/avatar_1761318309.png",
-      "ranking": 1156033,
+      "ranking": 1156584,
       "stats": {
         "totalSolved": 156,
         "easySolved": 42,
@@ -129,7 +129,7 @@
           "solved": 14,
           "points": 158,
           "category": "Language Proficiency",
-          "rank": 445934
+          "rank": 445981
         },
         {
           "name": "Python",
@@ -137,7 +137,7 @@
           "solved": 31,
           "points": 415,
           "category": "Language Proficiency",
-          "rank": 319609
+          "rank": 319653
         },
         {
           "name": "30 Days of Code",
