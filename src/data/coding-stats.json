@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T10:59:56.127Z",
+  "lastUpdated": "2026-12-10T02:50:54.655Z",
   "platforms": {
     "leetcode": {
       "username": "OmSharma152",
@@ -129,7 +129,7 @@
           "solved": 14,
           "points": 158,
           "category": "Language Proficiency",
-          "rank": 446287
+          "rank": 446333
         },
         {
           "name": "Python",
@@ -137,7 +137,7 @@
           "solved": 31,
           "points": 415,
           "category": "Language Proficiency",
-          "rank": 319883
+          "rank": 319923
         },
         {
           "name": "30 Days of Code",
